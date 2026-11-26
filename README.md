@@ -5,7 +5,7 @@
 VivaSloth uses an open-weight model hosted through OpenRouter. No large model files or local AI server are needed. Internet access is needed for AI generation.
 
 ## Features
-
+ 
 - Study dashboard with separate Home, Study Studio, Syllabus Map, Mock Viva, History and Settings screens.
 - Practical preparation pack and code explanations.
 - GTU-style answers for 2, 3, 4, 5 or 7 marks.
