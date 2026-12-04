@@ -2,7 +2,7 @@
 
 આ updated versionમાં sidebar dashboard અને નવા study tools છે. `Qwen GGUF` model અથવા `llama-server.exe` download કરવાની જરૂર નથી. AI માટે OpenRouterનું hosted open-weight model વપરાય છે, એટલે internet જોઈએ અને text તથા screenshot OpenRouterને મોકલાય છે.
 
-## હાલનો app update કરવો હોય તો
+## હાલનો app update કરવો હોય તો 
 
 1. VivaSlothની ચાલી રહેલી કાળી Command Prompt windowમાં `Ctrl + C` દબાવી app બંધ કર.
 2. તારા હાલના project folderમાં `.env` અને `.venv` છે તે જાળવી રાખજે. `.env`માં API key છે, એટલે એને delete કે overwrite ન કરવી.
