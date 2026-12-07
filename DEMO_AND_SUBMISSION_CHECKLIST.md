@@ -6,7 +6,7 @@ Use this before publishing the DEV post. Do not claim that a feature works until
 
 - [ ] Run `SETUP_ONCE.bat` successfully.
 - [ ] Copy `.env.example` to `.env` and add your OpenRouter API key. Do not show the key in the recording.
-- [ ] Start `START_VIVASLOTH.bat` and check that the header says `OpenRouter key set`.
+- [ ] Start `START_VIVASLOTH.bat` and check that the header says `OpenRouter key set`. 
 - [ ] Click **Try with a sample practical** and generate a prep pack.
 - [ ] Check that the output has an explanation, questions, and a revision checklist.
 - [ ] Try **Explain my code** and **Viva questions**.
